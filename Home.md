@@ -8,4 +8,4 @@ Endpoints
 - [Pick Lock](https://github.com/IntrepidPursuits/pick-pocket-server/wiki/Pick-Lock)
 - [Users](https://github.com/IntrepidPursuits/pick-pocket-server/wiki/Users)
 - [Edit Combination](https://github.com/IntrepidPursuits/pick-pocket-server/wiki/Edit-Combination)
-- [Push Notifications]()
+- [Push Notifications](https://github.com/IntrepidPursuits/pick-pocket-server/wiki/Push-Notifications)
