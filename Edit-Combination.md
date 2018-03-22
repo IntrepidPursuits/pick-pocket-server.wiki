@@ -1,7 +1,7 @@
 ## POST /edit-combination
 
 Requirements: 
-- `token`: unique identifier created by the server when a new user is added
+- `token`: unique user token provided by PickPocket backend
 - `userId`: user ID of lock owner
 - `combination`: the new lock combination
 
