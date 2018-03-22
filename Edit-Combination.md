@@ -22,6 +22,6 @@ Example response:
 
 ```json
 {
-  "response": "success"
+    "response": "success"
 }
 ```
