@@ -5,7 +5,7 @@ This wiki serves as the API reference for PickPocket
 Base URL: `https://5gbad1ceal.execute-api.us-east-1.amazonaws.com/release`
 
 Endpoints
-- [Pick Lock]()
+- [Pick Lock](https://github.com/IntrepidPursuits/pick-pocket-server/wiki/Pick-Lock)
 - [Users]()
 - [Edit Combination]()
 - [Push Notifications]()
