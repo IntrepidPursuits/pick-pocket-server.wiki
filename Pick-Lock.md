@@ -2,7 +2,7 @@
 
 Requirements: 
 - `username`: user ID of lock owner
-- `token`: unique identifier created by the server when a new user is added
+- `token`: unique user token provided by PickPocket backend
 - `guess`: combination to check against lock code
 
 Example request:
