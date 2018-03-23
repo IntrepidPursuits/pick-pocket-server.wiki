@@ -1,7 +1,7 @@
-## POST /picklock/:username
+## POST /picklock/:userId
 
 Requirements: 
-- `username`: user ID of lock owner
+- `userId`: user ID of lock owner
 - `token`: unique user token provided by PickPocket backend
 - `guess`: combination to check against lock code
 
