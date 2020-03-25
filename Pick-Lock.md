@@ -13,7 +13,7 @@ Content-Type: application/json
 
 {
     "token": "1e32c098-93cf-11e7-8bf1-e29045b92989",
-    "guess": "[2,3,2]"
+    "guess": [2,3,2]
 }
 ```
 
